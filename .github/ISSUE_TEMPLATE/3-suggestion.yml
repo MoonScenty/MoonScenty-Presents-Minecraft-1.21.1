@@ -1,0 +1,42 @@
+name: 제안
+description: 이런 게 있으면 좋겠어요. (모드, 퀘스트, 밸런스, 설정 등)
+title: "[제안] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        어떤 의견이든 환영해요!
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 제안인가요?
+      options:
+        - 모드 추가나 제거
+        - 퀘스트
+        - 밸런스 (너무 쉽거나 어려운 것)
+        - 설정이나 편의 기능
+        - 기타
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 제안 내용
+      placeholder: "예: 농사와 요리 챕터에 벌집 퀘스트가 있으면 좋겠어요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 필요한가요?
+      description: 플레이하면서 불편했던 점이나 있었으면 했던 순간을 알려 주세요.
+
+  - type: input
+    id: link
+    attributes:
+      label: 관련 링크 (선택)
+      description: 모드를 제안한다면 CurseForge나 Modrinth 주소를 적어 주세요.

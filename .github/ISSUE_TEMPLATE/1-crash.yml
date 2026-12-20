@@ -1,0 +1,68 @@
+name: 크래시 신고
+description: 게임이 꺼지거나 켜지지 않아요.
+title: "[크래시] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        불편을 드려 죄송해요. 아래 내용을 알려 주시면 빨리 고칠 수 있어요.
+
+        게임이 꺼지면 **Crash Assistant** 창이 함께 떠요.
+        창에서 **Upload all logs and copy a message for support** 버튼을 누르면 로그가 올라가고, 붙여 넣을 메시지가 복사돼요.
+
+  - type: input
+    id: version
+    attributes:
+      label: 모드팩 버전
+      placeholder: "예: 1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: when
+    attributes:
+      label: 언제 꺼졌나요?
+      options:
+        - 게임을 켜는 중
+        - 월드에 들어가는 중
+        - 플레이하는 중
+        - 월드를 나가거나 게임을 끄는 중
+        - 잘 모르겠어요
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 꺼지기 직전에 무엇을 하고 있었나요?
+      description: 들고 있던 아이템, 있던 곳(차원, 구조물), 누른 블록처럼 떠오르는 것을 적어 주세요.
+      placeholder: "예: 네더에서 Create 기계를 설치하자마자 꺼졌어요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 로그
+      description: |
+        Crash Assistant 버튼으로 복사한 메시지를 그대로 붙여 넣어 주세요.
+        창이 뜨지 않았다면 모드팩 폴더의 `crash-reports` 안 가장 최근 파일과 `logs/latest.log`를 끌어다 놓아 주세요.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: again
+    attributes:
+      label: 같은 방법으로 또 꺼지나요?
+      options:
+        - 매번 꺼져요
+        - 가끔 꺼져요
+        - 한 번만 꺼졌어요
+        - 아직 다시 해 보지 않았어요
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: 직접 바꾼 것
+      description: 모드를 더하거나 뺐거나, 셰이더나 리소스팩을 켰다면 적어 주세요. 없으면 비워 두세요.

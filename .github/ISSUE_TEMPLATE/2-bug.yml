@@ -1,0 +1,67 @@
+name: 버그 신고
+description: 게임은 돌아가는데 무언가 이상해요. (퀘스트, 조합법, 아이템, 화면 등)
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        알려 주셔서 고마워요! 게임이 꺼지는 문제라면 **크래시 신고**를 이용해 주세요.
+
+  - type: input
+    id: version
+    attributes:
+      label: 모드팩 버전
+      placeholder: "예: 1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어느 쪽 문제인가요?
+      options:
+        - 퀘스트
+        - 조합법
+        - 아이템이나 블록
+        - 몬스터나 구조물
+        - 화면, 글자, 번역
+        - 멀티플레이
+        - 기타
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇이 이상한가요?
+      placeholder: "예: 첫걸음 챕터의 '철' 퀘스트가 철 주괴를 들고 있어도 끝나지 않아요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 어떻게 하면 다시 볼 수 있나요?
+      description: 순서대로 적어 주시면 같은 상황을 만들어 볼 수 있어요.
+      placeholder: |
+        1.
+        2.
+        3.
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 원래는 어떻게 되어야 할 것 같나요?
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 스크린샷이나 영상
+      description: 화면을 보여 주시면 큰 도움이 돼요. 이미지를 여기로 끌어다 놓으면 돼요.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 로그 (선택)
+      description: 가능하면 모드팩 폴더의 `logs/latest.log` 파일을 끌어다 놓아 주세요.
