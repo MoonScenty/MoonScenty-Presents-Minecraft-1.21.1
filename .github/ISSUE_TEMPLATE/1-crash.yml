@@ -15,7 +15,7 @@ body:
     id: version
     attributes:
       label: 모드팩 버전
-      placeholder: "예: 1.0.0"
+      placeholder: "예: 0.0.2"
     validations:
       required: true
 
@@ -37,7 +37,7 @@ body:
     attributes:
       label: 꺼지기 직전에 무엇을 하고 있었나요?
       description: 들고 있던 아이템, 있던 곳(차원, 구조물), 누른 블록처럼 떠오르는 것을 적어 주세요.
-      placeholder: "예: 네더에서 Create 기계를 설치하자마자 꺼졌어요."
+      placeholder: "예: 네더에서 토크니즘 기계를 설치하자마자 꺼졌어요."
     validations:
       required: true
 
